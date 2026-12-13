@@ -319,7 +319,7 @@ ResearchSkills 的 Skill 设计基于认知架构理论 — [Soar](https://en.wi
 
 ### 理论基础
 
-完整论述 — 为什么科研困难、为什么 LLM 在科研上力不从心、以及 Skill 如何改变 Agent 行为 — 参见[《为什么科研是困难的》](docs/why-research-is-hard.md)。完整 Schema 规范参见 [Skill Schema Design](docs/superpowers/specs/2026-04-11-skill-schema-design.md)。
+完整论述 — 为什么科研困难、为什么 LLM 在科研上力不从心、以及 Skill 如何改变 Agent 行为 — 参见[《为什么科研是困难的》](docs/why-research-is-hard.md)。完整 Schema 规范参见 [Skill Schema Design](utils/SKILL_SCHEMA.md)。
 
 ---
 

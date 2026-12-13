@@ -227,7 +227,7 @@ Classified using Case-Based Reasoning terminology:
 
 ### Theoretical Foundation
 
-For the full rationale — why research is hard, why LLMs struggle with it, and how skills change agent behavior — see [Why Research Is Hard](docs/why-research-is-hard.md). For the complete schema specification, see [Skill Schema Design](docs/superpowers/specs/2026-04-11-skill-schema-design.md).
+For the full rationale — why research is hard, why LLMs struggle with it, and how skills change agent behavior — see [Why Research Is Hard](docs/why-research-is-hard.md). For the complete schema specification, see [Skill Schema Design](utils/SKILL_SCHEMA.md).
 
 ---
 
